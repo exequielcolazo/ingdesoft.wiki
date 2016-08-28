@@ -2,9 +2,7 @@
 Bienvenido al repositorio de nuestro Grupo 6!!
 
 ## Integrantes:
-* Brescia
-* Colazo
-* Eguia
+* Brescia, Tomas
+* Colazo, Exequiel
+* Eguia, Leandro
 
-## Secciones
- [LINK]()
